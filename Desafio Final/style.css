@@ -1,0 +1,25 @@
+body {
+  font-family: Arial;
+  background: radial-gradient(circle, #111, #000);
+  color: white;
+  text-align: center;
+}
+
+.container {
+  margin-top: 80px;
+}
+
+input, button {
+  padding: 10px;
+  margin: 10px;
+}
+
+button {
+  background: gold;
+  border: none;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
